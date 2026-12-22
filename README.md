@@ -1,13 +1,21 @@
+<p align="center">
+  <img src="docs/banner.svg" width="100%" alt="livestream-to-markdown-skill banner"/>
+</p>
+
 # livestream-to-markdown-skill（开源通用版 / Open-Source Edition）
 
 > **把 2–6 小时多人直播回放、圆桌播客或分享会（视频 / 原始文稿）整理成「分角色、分要点、可核验」结构化 Markdown 的 AI Agent Skill ＋ Whisper 漏窗补转工具**
 >
 > *De-branded, battle-tested AI Agent Skill & Whisper sliding-window gap recovery tool for turning multi-hour livestreams and podcasts into speaker-segmented, structured Markdown—without silently losing audio or flattening voices into AI essays.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-green.svg)](tools/gapcheck.py)
-[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-orange.svg)](SKILL.md)
-[![Edition](https://img.shields.io/badge/Edition-Open--Source%20Generic-teal.svg)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-green.svg?style=flat-square)](tools/gapcheck.py)
+[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-orange.svg?style=flat-square)](SKILL.md)
+[![Edition](https://img.shields.io/badge/Edition-Open--Source%20Generic-teal.svg?style=flat-square)](#)
+
+<p align="center">
+  <img src="docs/preview.svg" width="100%" alt="livestream-to-markdown-skill gapcheck.py preview"/>
+</p>
 
 本仓库是彻底去品牌泛化后的**开源通用版（Open-Source Edition）**：移除了所有特定社群名、场次日期、参与者昵称与本机路径，完整保留经过多场 **3–5 小时真实直播**实测打磨出的防漏、分割、校对与压缩工程规范。
 

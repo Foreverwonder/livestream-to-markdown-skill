@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="18" fill="url(#bg)" stroke="#334155" stroke-width="1"/>
+  <circle cx="1030" cy="60" r="180" fill="#a78bfa" opacity="0.11"/>
+  <circle cx="140" cy="285" r="130" fill="#34d399" opacity="0.09"/>
+  <rect x="56" y="48" width="44" height="4" rx="2" fill="url(#bar)"/>
+  <text x="112" y="55" font-size="13" font-weight="700" letter-spacing="1.6" fill="#a78bfa">OPEN-SOURCE GENERIC PIPELINE</text>
+  <text x="56" y="122" font-size="44" font-weight="800" fill="#f1f5f9">livestream-to-md</text>
+  <text x="56" y="168" font-size="18" fill="#cbd5e1">2–6 小时多人直播/播客转逐人结构化 Markdown ＋ 漏窗补转工具</text>
+  <rect x="56" y="220" width="112" height="34" rx="17" fill="#1e293b" fill-opacity="0.92" stroke="#334155" stroke-width="1"/>
+    <text x="112" y="242" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">gapcheck.py</text>
+  <rect x="180" y="220" width="150" height="34" rx="17" fill="#1e293b" fill-opacity="0.92" stroke="#334155" stroke-width="1"/>
+    <text x="255" y="242" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">No Diarization Split</text>
+  <rect x="342" y="220" width="96" height="34" rx="17" fill="#1e293b" fill-opacity="0.92" stroke="#334155" stroke-width="1"/>
+    <text x="390" y="242" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">3-Dim QA</text>
+  <rect x="450" y="220" width="114" height="34" rx="17" fill="#1e293b" fill-opacity="0.92" stroke="#334155" stroke-width="1"/>
+    <text x="507" y="242" font-size="13" font-weight="600" fill="#e2e8f0" text-anchor="middle">&lt;10k Export</text>
+  <text x="1148" y="274" font-size="12" fill="#64748b" text-anchor="end">github.com/Foreverwonder · MIT</text>
+  <g transform="translate(835,28)">
+    
+      <rect x="18" y="34" width="284" height="154" rx="14" fill="#0f172a" fill-opacity="0.72" stroke="#334155" stroke-width="1.5"/>
+      <text x="38" y="62" font-size="12" font-weight="700" fill="#a78bfa">WHISPER TIMELINE · GAP RECOVERY</text>
+      <rect x="38" y="109" width="7" height="22" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="52" y="100" width="7" height="40" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="66" y="93" width="7" height="54" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="80" y="104" width="7" height="32" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="94" y="96" width="7" height="48" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="108" y="107" width="7" height="26" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="122" y="111" width="7" height="18" rx="3.5" fill="#34d399" opacity="1"/><rect x="136" y="94" width="7" height="52" rx="3.5" fill="#34d399" opacity="1"/><rect x="150" y="101" width="7" height="38" rx="3.5" fill="#34d399" opacity="1"/><rect x="164" y="98" width="7" height="44" rx="3.5" fill="#34d399" opacity="1"/><rect x="178" y="106" width="7" height="28" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="192" y="102" width="7" height="36" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="206" y="92" width="7" height="56" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="220" y="109" width="7" height="22" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="234" y="97" width="7" height="46" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="248" y="103" width="7" height="34" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="262" y="95" width="7" height="50" rx="3.5" fill="#818cf8" opacity="0.78"/><rect x="276" y="108" width="7" height="24" rx="3.5" fill="#818cf8" opacity="0.78"/>
+      <rect x="116" y="78" width="66" height="84" rx="8" fill="#34d399" fill-opacity="0.12" stroke="#34d399" stroke-dasharray="4 3"/>
+      <text x="149" y="176" font-size="11" font-weight="700" fill="#6ee7b7" text-anchor="middle">RESCUED +30s</text>
+  </g>
+</svg>
