@@ -1,35 +1,39 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
-  <rect x="0.5" y="0.5" width="1199" height="429" rx="18" fill="#0b1120" stroke="#334155" stroke-width="1"/>
-  <rect x="28" y="28" width="760" height="374" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
-  <rect x="28" y="28" width="760" height="40" rx="14" fill="#1e293b"/>
-  <rect x="28" y="54" width="760" height="14" fill="#1e293b"/>
-  <circle cx="52" cy="48" r="6" fill="#ef4444"/><circle cx="72" cy="48" r="6" fill="#f59e0b"/><circle cx="92" cy="48" r="6" fill="#22c55e"/>
-  <text x="408" y="53" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="12.5" fill="#94a3b8" text-anchor="middle">tools/gapcheck.py --detect-only</text>
-  <text x="54" y="104" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#a78bfa">$ python tools/gapcheck.py audio_16k.wav merged.srt --detect-only</text>
-  <text x="54" y="133" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#94a3b8"></text>
-  <text x="54" y="162" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#fbbf24">Subtitle cues: 2 -&gt; missed windows: 1 (0.5 min)</text>
-  <text x="54" y="191" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#34d399">  gap#00: 00:00:27 -&gt; 00:00:57   ← 静默吞窗已精准定位</text>
-  <text x="54" y="220" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#94a3b8"></text>
-  <text x="54" y="249" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#64748b"># Force-retranscribe with OpenVINO Whisper:</text>
-  <text x="54" y="278" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#38bdf8">$ python tools/gapcheck.py audio_16k.wav merged.srt \</text>
-  <text x="54" y="307" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#38bdf8">    --model $WHISPER_MODEL_DIR --lang zh</text>
-  <text x="54" y="336" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#94a3b8"></text>
-  <text x="54" y="365" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#34d399">[00:00:27] 86 chars rescued -&gt; gapcheck_report.txt</text>
-  <text x="54" y="394" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#94a3b8"># Math rule: win=30s, stride=27s =&gt; 24s gap = 1 window</text>
+  <rect x="0.5" y="0.5" width="1199" height="429" rx="16" fill="#faf9f5" stroke="#e2ddd3" stroke-width="1"/>
+  <rect x="28" y="28" width="760" height="374" rx="12" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.2"/>
+  <rect x="28" y="28" width="760" height="38" rx="12" fill="#f3efe6"/>
+  <rect x="28" y="54" width="760" height="12" fill="#f3efe6"/>
+  <circle cx="52" cy="47" r="5.5" fill="#e11d48" opacity="0.65"/><circle cx="70" cy="47" r="5.5" fill="#d97706" opacity="0.65"/><circle cx="88" cy="47" r="5.5" fill="#16a34a" opacity="0.65"/>
+  <text x="408" y="52" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="12" fill="#57534e" text-anchor="middle">tools/gapcheck.py --detect-only</text>
+  <text x="52" y="104" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="700" fill="#6d28d9">$ python tools/gapcheck.py audio_16k.wav merged.srt --detect-only</text>
+  <text x="52" y="133" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#78716c"></text>
+  <text x="52" y="162" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="700" fill="#b45309">Subtitle cues: 2 -&gt; missed windows: 1 (0.5 min)</text>
+  <text x="52" y="191" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="700" fill="#15803d">  gap#00: 00:00:27 -&gt; 00:00:57  ← 静默吞窗已精准定位</text>
+  <text x="52" y="220" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#78716c"></text>
+  <text x="52" y="249" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#78716c"># Force-retranscribe with OpenVINO Whisper:</text>
+  <text x="52" y="278" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#1d4ed8">$ python tools/gapcheck.py audio_16k.wav merged.srt \</text>
+  <text x="52" y="307" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#1d4ed8">    --model $WHISPER_MODEL_DIR --lang zh</text>
+  <text x="52" y="336" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#78716c"></text>
+  <text x="52" y="365" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="700" fill="#15803d">[00:00:27] 86 chars rescued -&gt; gapcheck_report.txt</text>
+  <text x="52" y="394" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#57534e"># Math rule: win=30s, stride=27s =&gt; 24s gap = 1 window</text>
   <g transform="translate(812,28)">
-    <rect width="360" height="374" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
-   <text x="26" y="42" font-size="16" font-weight="800" fill="#f1f5f9">防漏与分割四道防线</text>
-   <rect x="26" y="64" width="308" height="62" rx="10" fill="#0f172a" stroke="#a78bfa"/>
-   <text x="42" y="90" font-size="14" font-weight="700" fill="#ddd6fe">1. 分 P 与纯视频轨清点</text>
-   <text x="42" y="112" font-size="12" fill="#94a3b8">杜绝漏掉 P2 后半场或 .m4a 音轨报错</text>
-   <rect x="26" y="140" width="308" height="62" rx="10" fill="#0f172a" stroke="#34d399"/>
-   <text x="42" y="166" font-size="14" font-weight="700" fill="#6ee7b7">2. 滑窗断口补转 (gapcheck)</text>
-   <text x="42" y="188" font-size="12" fill="#94a3b8">捞回 VAD / 能量门限吞掉的轻声原话</text>
-   <rect x="26" y="216" width="308" height="62" rx="10" fill="#0f172a" stroke="#38bdf8"/>
-   <text x="42" y="242" font-size="14" font-weight="700" fill="#7dd3fc">3. 无 Diarization 说话人分割</text>
-   <text x="42" y="264" font-size="12" fill="#94a3b8">全场地图 ＋ 点名/自报/答疑话语骨架</text>
-   <rect x="26" y="292" width="308" height="62" rx="10" fill="#0f172a" stroke="#f472b6"/>
-   <text x="42" y="318" font-size="14" font-weight="700" fill="#f9a8d4">4. &lt;1 万字单篇社媒精简</text>
-   <text x="42" y="340" font-size="12" fill="#94a3b8">不拆篇 · 保原话数字 · 三维事实核查</text>
+    <rect width="360" height="374" rx="12" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.2"/>
+   <text x="26" y="42" font-size="16" font-weight="800" fill="#1c1917">防漏与分割四道防线</text>
+   <rect x="26" y="64" width="308" height="62" rx="10" fill="#faf9f5" stroke="#d6d3d1"/>
+   <rect x="26" y="64" width="4" height="62" rx="2" fill="#6d28d9"/>
+   <text x="42" y="90" font-size="14" font-weight="700" fill="#1c1917">1. 分 P 与纯视频轨清点</text>
+   <text x="42" y="112" font-size="12" fill="#57534e">杜绝漏掉 P2 后半场或 .m4a 音轨报错</text>
+   <rect x="26" y="140" width="308" height="62" rx="10" fill="#faf9f5" stroke="#d6d3d1"/>
+   <rect x="26" y="140" width="4" height="62" rx="2" fill="#15803d"/>
+   <text x="42" y="166" font-size="14" font-weight="700" fill="#1c1917">2. 滑窗断口补转 (gapcheck)</text>
+   <text x="42" y="188" font-size="12" fill="#57534e">捞回 VAD / 能量门限吞掉的轻声原话</text>
+   <rect x="26" y="216" width="308" height="62" rx="10" fill="#faf9f5" stroke="#d6d3d1"/>
+   <rect x="26" y="216" width="4" height="62" rx="2" fill="#1d4ed8"/>
+   <text x="42" y="242" font-size="14" font-weight="700" fill="#1c1917">3. 无 Diarization 说话人分割</text>
+   <text x="42" y="264" font-size="12" fill="#57534e">全场地图 ＋ 点名/自报/答疑话语骨架</text>
+   <rect x="26" y="292" width="308" height="62" rx="10" fill="#faf9f5" stroke="#d6d3d1"/>
+   <rect x="26" y="292" width="4" height="62" rx="2" fill="#b45309"/>
+   <text x="42" y="318" font-size="14" font-weight="700" fill="#1c1917">4. &lt;1 万字单篇社媒精简</text>
+   <text x="42" y="340" font-size="12" fill="#57534e">不拆篇 · 保原话数字 · 三维事实核查</text>
   </g>
 </svg>
