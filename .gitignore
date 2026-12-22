@@ -1,0 +1,13 @@
+# Outputs & scratch audio
+*.wav
+*.m4a
+*.mp4
+*.srt
+*.vtt
+gapcheck/
+out/
+logs/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
